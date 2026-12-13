@@ -23,7 +23,7 @@ if (Astro.site === undefined) {
 
 const siteUrl = Astro.site.toString()
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).toString()
-const faviconUrl = new URL('/favicon.webp', Astro.site).toString()
+const faviconUrl = new URL('/favicon.svg', Astro.site).toString()
 
 const siteName = 'OUCC - 大阪大学コンピュータクラブ'
 const siteNameShort = 'OUCC'
@@ -38,7 +38,10 @@ const composedTitle = title === undefined ? siteName : `${title} | ${siteName}`
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" type="image/webp" href="/favicon.webp" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <title>{composedTitle}</title>
     <slot name="header" />
     <meta property="og:url" content={canonicalUrl} />
