@@ -25,7 +25,8 @@ cf. [ディレクトリ構成 🚀 Astroドキュメント](https://docs.astro.b
 ```
 /
 ├── public/             # https://oucc.org/ の直下に置くファイル
-│   └── favicon.svg
+│   ├── favicon.svg
+│   └── ...
 ├── src/
 │   ├── assets/         # 画像やアイコンなどの静的ファイル
 │   ├── pages/          # ページ
