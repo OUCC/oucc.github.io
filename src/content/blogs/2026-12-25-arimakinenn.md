@@ -1,6 +1,6 @@
 ---
 title: 今年の競馬を振り返る
-description: 有馬記念の予想
+description: 2026年の有馬記念の予想と今年の競馬収支を書きます。
 author: yuuma
 category: other
 tags: [advent-calendar]
@@ -14,8 +14,6 @@ tags: [advent-calendar]
 
 ## 今年の競馬収支
 
-おそらく部員が一番気になるところがここでしょう。
-有馬記念を除いてですが
 おそらく部員の皆さんが一番気になっているのはここでしょう。
 
 有馬記念の結果を除いた、今年の月別競馬収支を公開します。
